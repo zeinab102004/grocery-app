@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_orderd_item_orderd_items",
+  "info": {
+    "displayName": "orderdItem"
+  },
+  "options": {},
+  "attributes": {
+    "quantity": {
+      "type": "integer"
+    },
+    "amount": {
+      "type": "decimal"
+    },
+    "product": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}
